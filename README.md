@@ -192,6 +192,6 @@ A seguir, algumas imagens que mostram o funcionamento do sistema.
 
 Este projeto conta com seu próprio repositório na plataforma GitHub, presente no link:
 
-https://github.com/lorenapm2121/radar_concursos
+https://github.com/lorenapm2121/Radar-de-Concursos
 
 
