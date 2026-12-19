@@ -182,11 +182,11 @@ A seguir, algumas imagens que mostram o funcionamento do sistema.
 
 ![Tabela de armazenamento de editais, parte 1 (PostgreSQL)](imagensREADME/tabelaeditais1.jpeg)
 
-![Tabela de armazenamento de editais, parte 2 (PostgreSQL)](imagensREADME/tabelaseditais2.jpeg)
+![Tabela de armazenamento de editais, parte 2 (PostgreSQL)](imagensREADME/tabelaeditais2.jpeg)
 
 ![Captura de tela da notificação do Telegram (Android)](imagensREADME/print_notificacao.jpeg)
 
-![Captura de tela do chat do Telegram bot Radar de Concursos (Android)](imagensREADM/print_chat.jpeg)
+![Captura de tela do chat do Telegram bot Radar de Concursos (Android)](imagensREADME/print_chat.jpeg)
 
 ## Repositório
 
